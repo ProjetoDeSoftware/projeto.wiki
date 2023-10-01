@@ -1,1 +1,1 @@
-[Template de Caso de Uso.pdf](https://github.com/ProjetoDeSoftware/projeto/files/12643782/Template.de.Caso.de.Uso.pdf)
+[file:///C:/Users/Giovana/OneDrive/%C3%81rea%20de%20Trabalho/CI%C3%8ANC%20COMP%20MACK/4%C2%BA%20semestre%202023/Projeto%20de%20Software/Template%20de%20Caso%20de%20USo%20(1).pdf](Template de Caso de uso)
