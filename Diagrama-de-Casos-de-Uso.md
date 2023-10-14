@@ -1,3 +1,3 @@
 Diagrama:
 
-https://github.com/ProjetoDeSoftware/projeto/blob/main/E-EST%C3%89TICA-P%C3%A1gina-1.drawio.png
+![](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G16zIUcYekCZB4bsTSJYIYdIHnLuehkWr4)
