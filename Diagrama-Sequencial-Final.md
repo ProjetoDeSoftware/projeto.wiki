@@ -1,4 +1,5 @@
 Diagramas:
-![Captura de Tela 2023-11-09 às 19 33 32](https://github.com/ProjetoDeSoftware/projeto/assets/130491724/8a6e8409-99eb-4736-b11c-00cb1795587f)
-![Captura de Tela 2023-11-09 às 19 33 47](https://github.com/ProjetoDeSoftware/projeto/assets/130491724/2d8d96d8-8be8-4b44-87b6-bffebce7e4bb)
+
+![Captura de Tela 2023-11-10 às 15 09 18](https://github.com/ProjetoDeSoftware/projeto/assets/130491724/4702ce82-43ed-4399-a50d-467aa5907463)
+![Captura de Tela 2023-11-10 às 15 09 36](https://github.com/ProjetoDeSoftware/projeto/assets/130491724/693932a0-9964-4ac1-8771-eca7c24e2901)
 
