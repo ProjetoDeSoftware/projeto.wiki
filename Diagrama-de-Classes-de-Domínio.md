@@ -1,3 +1,3 @@
 Imagem do Diagrama:
+![E-ESTÉTICA-Página-2 drawio](https://github.com/ProjetoDeSoftware/projeto/assets/124937228/3b8fef4b-fb85-4eb0-b0bf-bf6c51151855)
 
-![Captura de Tela 2023-11-09 às 19 32 02](https://github.com/ProjetoDeSoftware/projeto/assets/130491724/c02f10d3-8c1b-4762-9c11-b938a8f3404e)
