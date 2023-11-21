@@ -1,3 +1,5 @@
 Imagem do Diagrama:
-![E-ESTÉTICA-Página-2 drawio](https://github.com/ProjetoDeSoftware/projeto/assets/124937228/3b8fef4b-fb85-4eb0-b0bf-bf6c51151855)
+![E-ESTÉTICA-Página-8 drawio](https://github.com/ProjetoDeSoftware/projeto/assets/124937228/eae2d966-1ac0-45ea-ba9a-3c589a9f8ae6)
+
+
 
